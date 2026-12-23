@@ -747,7 +747,10 @@ namespace HashCalc
             string nl = Environment.NewLine;
             MessageBox.Show(this,
                 Lang.T("about.version") + nl + nl +
-                Lang.T("about.desc") + nl + nl +
+                Lang.T("about.desc") + nl +
+                Lang.T("about.author") + nl +
+                Lang.T("about.email") + nl +
+                Lang.T("about.url") + nl + nl +
                 Lang.T("about.note1") + nl +
                 Lang.T("about.note2"),
                 Lang.T("about.title"), MessageBoxButtons.OK, MessageBoxIcon.Information);

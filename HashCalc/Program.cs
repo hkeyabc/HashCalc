@@ -142,6 +142,9 @@ namespace HashCalc
             Console.WriteLine("  HashCalc.exe                             Launch GUI when no arguments");
             Console.WriteLine();
             Console.WriteLine("Encoding (-e): utf8 | gbk | unicode | utf16be | ascii   (default utf8)");
+            Console.WriteLine();
+            Console.WriteLine("Author: hkeyabc <admin@hkeyabc.com>");
+            Console.WriteLine("Source: https://github.com/hkeyabc/HashCalc");
         }
     }
 }

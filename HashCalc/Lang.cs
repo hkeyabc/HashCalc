@@ -73,6 +73,9 @@ namespace HashCalc
                 "about.desc", "File / text MD5 · SHA1 · SHA256 · CRC32 hash tool",
                 "about.note1", "Portable, no installation. Runs on .NET Framework; double-click to start.",
                 "about.note2", "Supports drag & drop, streaming for large files, and multiple text encodings.",
+                "about.author", "Author: hkeyabc",
+                "about.email", "Email: admin@hkeyabc.com",
+                "about.url", "Website: https://github.com/hkeyabc/HashCalc",
                 "about.title", "About HashCalc",
                 "lang.label", "Language:"
             );
@@ -120,6 +123,9 @@ namespace HashCalc
                 "about.desc", "文件 / 文本 MD5 · SHA1 · SHA256 · CRC32 校验工具",
                 "about.note1", "绿色免安装，基于 .NET Framework，双击即可运行。",
                 "about.note2", "支持拖放文件、大文件流式计算、多种文本编码。",
+                "about.author", "作者：hkeyabc",
+                "about.email", "邮箱：admin@hkeyabc.com",
+                "about.url", "网址：https://github.com/hkeyabc/HashCalc",
                 "about.title", "关于 HashCalc",
                 "lang.label", "语言:"
             );
@@ -167,6 +173,9 @@ namespace HashCalc
                 "about.desc", "檔案 / 文字 MD5 · SHA1 · SHA256 · CRC32 檢查工具",
                 "about.note1", "綠色免安裝，基於 .NET Framework，雙擊即可執行。",
                 "about.note2", "支援拖放檔案、大檔案串流計算、多種文字編碼。",
+                "about.author", "作者：hkeyabc",
+                "about.email", "郵箱：admin@hkeyabc.com",
+                "about.url", "網址：https://github.com/hkeyabc/HashCalc",
                 "about.title", "關於 HashCalc",
                 "lang.label", "語言:"
             );
